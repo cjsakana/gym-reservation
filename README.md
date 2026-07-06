@@ -1,4 +1,6 @@
-**前端小程序**： https://github.com/cjsakana/gym-reservation-miniprogarm 
+**前台小程序**：https://github.com/cjsakana/gym-reservation-miniprogarm 
+**后台web**：https://github.com/cjsakana/grs-admin-vue
+
 # 启动
 - 启动项目前，请确保已安装go环境，并配置好GOPATH和GOROOT
 - 进入项目目录：`cd gym-reservation`
