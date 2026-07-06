@@ -1,4 +1,4 @@
-**前台小程序**：https://github.com/cjsakana/gym-reservation-miniprogarm 
+**前台小程序**：https://github.com/cjsakana/gym-reservation-miniprogarm   
 **后台web**：https://github.com/cjsakana/grs-admin-vue
 
 # 启动
