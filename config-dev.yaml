@@ -1,0 +1,59 @@
+email:
+  host: smtp.qq.com
+  port: 465
+  from: 
+  nickname: 
+  secret: 
+  is_ssl: true
+
+jwt:
+  access_token_secret: qsHUADZu9izXb8-rRl8SeSuZBYdoOasxDPSNWmrtL_4=
+  refresh_token_secret: qsHUADZu9izXb8-rRl8SeSuZBYdoOasxDPSNWmrtL_4=
+  access_token_expiry_time: 2h
+  refresh_token_expiry_time: 7d
+  issuer: 
+
+mysql:
+  host: 127.0.0.1
+  port: 3306
+  config: charset=utf8mb4&parseTime=True&loc=Local
+  db_name: grs2
+  username: root
+  password: 123456
+  max_idle_conns: 10
+  max_open_conns: 100
+  log_mode: info
+
+redis:
+  address: 127.0.0.1:6379
+  password: ""
+  db: 0
+
+system:
+  host: 0.0.0.0
+  port: 8080
+  env: debug
+  router_prefix: api
+  use_multipoint: true
+  oss_type: local
+
+upload:
+  size: 20
+  path: uploads
+
+website:
+  logo: 
+  title: 运动场馆中心
+  time: "7:00-23:00"
+  notice: "
+    1. 可预定体育馆中心及装备中心消费；\n
+    2. 订场后距离开场三小时以上可无条件取消并退款，不足三小时无法退款；
+  "
+  phone: 0000-0000000
+zap:
+  level: info
+  filename: log/grs.log
+  max_size: 200
+  max_backups: 30
+  max_age: 5
+  is_console_print: true
